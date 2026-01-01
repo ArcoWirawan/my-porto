@@ -1,0 +1,288 @@
+:root {
+    --text-color: #1a1c20;  
+    --link-color: #4a764a; /* warna untuk <a> */
+    --background-color: #eeeff1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+
+}
+
+body {
+    font-family: 'popins', sans-serif;
+    background-color:url(--background-color);
+}
+
+a {
+    color: var(--link-color);
+    text-decoration: none;
+}
+
+/* Nav style */
+
+nav {
+    display: flex;
+    justify-content:space-between; 
+    align-items:center; /* menempatkan item di tengah lebar */
+    
+    padding: 0 50px; 
+    height: 100px;
+    font-size: 25px;
+    
+}
+
+nav .left-nav a {
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight:700;
+}
+
+nav .right-nav a {
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 20px;
+    margin: 0 20px;
+    
+}
+
+nav .right-nav a span {
+    margin-left: 20px;
+}
+
+
+/* Karena email adalah element terakhir, maka gunakana :last-child */
+nav .right-nav a:last-child {
+    color: var(--background-color);
+    background-color: var(--text-color);
+    padding: 0 10px;
+    border-radius:30px;
+}
+
+
+/* main {
+
+} */
+
+
+/* for section hero */
+.Hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    margin: 50px 0;
+    margin:50px 0;
+    margin-bottom: 110px;
+    gap: 60px;
+}
+.Hero #text {
+    flex: 10;
+}
+
+
+.Hero #text h2 {
+    font-size: 40px;
+}
+
+.Hero #text #links {
+    margin-top: 25px;
+}
+
+.Hero #text #links a {
+    display: inline-block;
+    padding: 5px 10px;
+    border:2px solid var(--link-color);
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: .1s;
+}                                                                   
+
+.Hero #text #links a:hover {
+    color:rgb(58, 196, 65);
+    border: 5px solid var(--text-color);
+}
+
+/* my photo - hero section */
+.Hero .head-photo {
+    display: flex;
+    flex: 2;
+    justify-content:center;
+}
+
+.Hero .head-photo img {
+    width: 350px;
+    border-radius: 50%;
+}
+
+/* Section 2: Skills */
+
+#skills {
+    padding: 0 50px; /* panjang = 0, lebar = 50px*/
+    /* padding: 0 50px 10px; /* panjang = 0, lebar = 50px*, panjang bawah = 10px/ */
+    margin-bottom: 100px;
+}
+
+#skills h2 {
+    text-align:center;
+    font-size: 40px
+}
+
+#skills #text-skills {
+    text-align:center;
+    margin-bottom: 20px;
+}
+
+/* saya ingin mengubah 3 element ini supaya:
+1. sebaris
+2. 
+3. 
+*/
+
+#skills #colls {
+    display: flex;
+    justify-content: center;
+    flex-wrap:wrap;
+}
+
+#skills h2 {
+    text-align:center;
+    font-size:40px;
+}
+
+#skills #text-skills {
+    text-align:center;
+    margin-bottom: 30px;
+}
+
+
+#skills  #colls #cell-skills { 
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 10px;
+
+    width: 200px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: 1.5px solid #d3d3d3;
+    border-radius: 10px;
+}
+
+#skills #colls #cell-skills img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 2px;
+}
+
+#skills #colls #cell-skills span {
+    font-size:20px;
+}
+
+
+
+
+/* --- Section 3 : documentation --- */
+.documentation-page {
+    /* padding: 0 50px; */
+    margin-bottom: 100px;
+    padding: 60px 20px;
+    background-color: #eeeff1;
+}
+
+.documentation-page h2 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.documentation-page .doc {
+    margin: 10px 300px 10px 300px ;
+    align-items: center;
+}
+
+
+.documentation-page .doc .download-cv {
+    margin-top:50px ;
+    color: var(--text-color);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    
+    border: 2px solid var(--text-color);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.documentation-page .doc .download-cv:hover {
+    background-color:beige;
+    transition: .5s;
+    border: 2px solid var(--text-color);
+}   
+
+.documentation-page .doc .download-cv a {
+    font-size: 20px;
+}
+
+/* photo documentation */
+.documentation-page .doc .about-gallery {
+    margin-top: 100px;
+    flex: 1.5; /* Porsi gambar lebih besar */
+    display: flex;
+    gap: 5px;
+    width: 350px; /* Tinggi fix biar rapi */
+}
+
+.documentation-page .doc .gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Efek Hover Zoom */
+.gallery-item:hover img {
+  transform: scale(1.1);  /* skala gambar 1.1 */
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  padding: 15px;
+  opacity: 0; /* Sembunyi dulu */
+  transition: 0.3s;
+}
+
+.overlay span {
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.gallery-item:hover .overlay {
+  opacity: 1; /* Muncul pas di-hover */
+}
+
+
+.main-photo {
+  flex: 2; /* Foto utama lebar */
+}
+
